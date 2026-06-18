@@ -1,0 +1,9 @@
+#include "../Header.h"
+
+IDI_ICON1 ICON "GameTime.ico"
+
+STRINGTABLE 
+{
+	1000, "HelloWorld!!"
+	1001, "just a test - 1001"
+}

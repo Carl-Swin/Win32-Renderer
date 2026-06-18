@@ -1,0 +1,13 @@
+#include "Resource.h"
+
+IDI_ICON1 ICON "GameTime.ico"
+
+STRINGTABLE 
+{
+	1000, "HelloWorld!!"
+	1001, "just a test - 1001"
+}
+
+//char buf[200];
+//LoadString(GetModuleHandle(NULL), 1001, buf, 200);
+//std::cout << buf << std::endl;
